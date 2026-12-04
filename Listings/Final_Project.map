@@ -1293,6 +1293,9 @@ Removing Unused input sections from the image.
     Removing system_stm32f4xx.o(i.SystemCoreClockUpdate), (192 bytes).
     Removing system_stm32f4xx.o(.constdata), (24 bytes).
     Removing system_stm32f4xx.o(.data), (4 bytes).
+    Removing stm32f4xx_hal_i2c.o(.rev16_text), (4 bytes).
+    Removing stm32f4xx_hal_i2c.o(.revsh_text), (4 bytes).
+    Removing stm32f4xx_hal_i2c.o(.rrx_text), (6 bytes).
     Removing rt_cmsis.o(.rev16_text), (4 bytes).
     Removing rt_cmsis.o(.revsh_text), (4 bytes).
     Removing rt_cmsis.o(.rrx_text), (6 bytes).
@@ -1396,7 +1399,7 @@ Removing Unused input sections from the image.
     Removing rt_time.o(i.rt_time_get), (12 bytes).
     Removing rt_membox.o(i._calloc_box), (30 bytes).
 
-488 unused section(s) (total 47691 bytes) removed from the image.
+491 unused section(s) (total 47705 bytes) removed from the image.
 
 ==============================================================================
 
@@ -1407,55 +1410,55 @@ Image Symbol Table
     Symbol Name                              Value     Ov Type        Size  Object(Section)
 
     ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit2.o ABSOLUTE
-    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit1.o ABSOLUTE
     ../clib/angel/boardlib.s                 0x00000000   Number         0  boardshut.o ABSOLUTE
-    ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_copy.o ABSOLUTE
+    ../clib/angel/boardlib.s                 0x00000000   Number         0  boardinit1.o ABSOLUTE
     ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_zi.o ABSOLUTE
-    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit2.o ABSOLUTE
+    ../clib/angel/handlers.s                 0x00000000   Number         0  __scatter_copy.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry2.o ABSOLUTE
     ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry.o ABSOLUTE
     ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit.o ABSOLUTE
-    ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry2.o ABSOLUTE
+    ../clib/angel/kernel.s                   0x00000000   Number         0  rtexit2.o ABSOLUTE
     ../clib/angel/kernel.s                   0x00000000   Number         0  __rtentry4.o ABSOLUTE
+    ../clib/angel/rt.s                       0x00000000   Number         0  rt_raise.o ABSOLUTE
     ../clib/angel/rt.s                       0x00000000   Number         0  rt_div0.o ABSOLUTE
     ../clib/angel/rt.s                       0x00000000   Number         0  aeabi_ldiv0.o ABSOLUTE
     ../clib/angel/rt.s                       0x00000000   Number         0  aeabi_ldiv0_sigfpe.o ABSOLUTE
-    ../clib/angel/rt.s                       0x00000000   Number         0  rt_raise.o ABSOLUTE
     ../clib/angel/scatter.s                  0x00000000   Number         0  __scatter.o ABSOLUTE
     ../clib/angel/startup.s                  0x00000000   Number         0  __main.o ABSOLUTE
-    ../clib/angel/sys.s                      0x00000000   Number         0  use_no_semi.o ABSOLUTE
-    ../clib/angel/sys.s                      0x00000000   Number         0  libspace.o ABSOLUTE
     ../clib/angel/sys.s                      0x00000000   Number         0  sys_stackheap_outer.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  libspace.o ABSOLUTE
+    ../clib/angel/sys.s                      0x00000000   Number         0  use_no_semi.o ABSOLUTE
     ../clib/angel/sys.s                      0x00000000   Number         0  indicate_semi.o ABSOLUTE
-    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_exit.o ABSOLUTE
     ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_command.o ABSOLUTE
+    ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_exit.o ABSOLUTE
     ../clib/angel/sysapp.c                   0x00000000   Number         0  sys_wrch.o ABSOLUTE
-    ../clib/armsys.c                         0x00000000   Number         0  argv_veneer.o ABSOLUTE
     ../clib/armsys.c                         0x00000000   Number         0  no_argv.o ABSOLUTE
-    ../clib/armsys.c                         0x00000000   Number         0  _get_argv_nomalloc.o ABSOLUTE
     ../clib/armsys.c                         0x00000000   Number         0  argv_veneer.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  argv_veneer.o ABSOLUTE
+    ../clib/armsys.c                         0x00000000   Number         0  _get_argv_nomalloc.o ABSOLUTE
     ../clib/heapalloc.c                      0x00000000   Number         0  hrguard.o ABSOLUTE
     ../clib/heapaux.c                        0x00000000   Number         0  heapauxi.o ABSOLUTE
+    ../clib/libinit.s                        0x00000000   Number         0  libinit2.o ABSOLUTE
     ../clib/libinit.s                        0x00000000   Number         0  libshutdown.o ABSOLUTE
     ../clib/libinit.s                        0x00000000   Number         0  libinit.o ABSOLUTE
     ../clib/libinit.s                        0x00000000   Number         0  libshutdown2.o ABSOLUTE
-    ../clib/libinit.s                        0x00000000   Number         0  libinit2.o ABSOLUTE
     ../clib/longlong.s                       0x00000000   Number         0  lludivv7m.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_formal.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_rtred_inner.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_abrt_inner.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_inner.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_pvfn_inner.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_outer.o ABSOLUTE
     ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_outer.o ABSOLUTE
     ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_formal.o ABSOLUTE
     ../clib/signal.c                         0x00000000   Number         0  defsig_stak_inner.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_general.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  __raise.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_pvfn_inner.o ABSOLUTE
     ../clib/signal.c                         0x00000000   Number         0  defsig_cppl_inner.o ABSOLUTE
     ../clib/signal.c                         0x00000000   Number         0  defsig_segv_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_other.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  __raise.o ABSOLUTE
     ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_inner.o ABSOLUTE
     ../clib/signal.c                         0x00000000   Number         0  defsig_exit.o ABSOLUTE
-    ../clib/signal.c                         0x00000000   Number         0  defsig_other.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_general.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_formal.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_fpe_outer.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_abrt_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtred_inner.o ABSOLUTE
+    ../clib/signal.c                         0x00000000   Number         0  defsig_rtmem_inner.o ABSOLUTE
     ../clib/signal.s                         0x00000000   Number         0  defsig.o ABSOLUTE
     ../clib/stdlib.c                         0x00000000   Number         0  exit.o ABSOLUTE
     ../fplib/fpinit.s                        0x00000000   Number         0  fpinit.o ABSOLUTE
@@ -1479,6 +1482,7 @@ Image Symbol Table
     C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma.c 0x00000000   Number         0  stm32f4xx_hal_dma.o ABSOLUTE
     C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma_ex.c 0x00000000   Number         0  stm32f4xx_hal_dma_ex.o ABSOLUTE
     C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_gpio.c 0x00000000   Number         0  stm32f4xx_hal_gpio.o ABSOLUTE
+    C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_i2c.c 0x00000000   Number         0  stm32f4xx_hal_i2c.o ABSOLUTE
     C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr.c 0x00000000   Number         0  stm32f4xx_hal_pwr.o ABSOLUTE
     C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr_ex.c 0x00000000   Number         0  stm32f4xx_hal_pwr_ex.o ABSOLUTE
     C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.1\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_rcc.c 0x00000000   Number         0  stm32f4xx_hal_rcc.o ABSOLUTE
@@ -1491,6 +1495,7 @@ Image Symbol Table
     C:\\Keil_v5\\ARM\\PACK\\Keil\\STM32F4xx_DFP\\2.17.1\\Drivers\\STM32F4xx_HAL_Driver\\Src\\stm32f4xx_hal_dma.c 0x00000000   Number         0  stm32f4xx_hal_dma.o ABSOLUTE
     C:\\Keil_v5\\ARM\\PACK\\Keil\\STM32F4xx_DFP\\2.17.1\\Drivers\\STM32F4xx_HAL_Driver\\Src\\stm32f4xx_hal_dma_ex.c 0x00000000   Number         0  stm32f4xx_hal_dma_ex.o ABSOLUTE
     C:\\Keil_v5\\ARM\\PACK\\Keil\\STM32F4xx_DFP\\2.17.1\\Drivers\\STM32F4xx_HAL_Driver\\Src\\stm32f4xx_hal_gpio.c 0x00000000   Number         0  stm32f4xx_hal_gpio.o ABSOLUTE
+    C:\\Keil_v5\\ARM\\PACK\\Keil\\STM32F4xx_DFP\\2.17.1\\Drivers\\STM32F4xx_HAL_Driver\\Src\\stm32f4xx_hal_i2c.c 0x00000000   Number         0  stm32f4xx_hal_i2c.o ABSOLUTE
     C:\\Keil_v5\\ARM\\PACK\\Keil\\STM32F4xx_DFP\\2.17.1\\Drivers\\STM32F4xx_HAL_Driver\\Src\\stm32f4xx_hal_pwr.c 0x00000000   Number         0  stm32f4xx_hal_pwr.o ABSOLUTE
     C:\\Keil_v5\\ARM\\PACK\\Keil\\STM32F4xx_DFP\\2.17.1\\Drivers\\STM32F4xx_HAL_Driver\\Src\\stm32f4xx_hal_pwr_ex.c 0x00000000   Number         0  stm32f4xx_hal_pwr_ex.o ABSOLUTE
     C:\\Keil_v5\\ARM\\PACK\\Keil\\STM32F4xx_DFP\\2.17.1\\Drivers\\STM32F4xx_HAL_Driver\\Src\\stm32f4xx_hal_rcc.c 0x00000000   Number         0  stm32f4xx_hal_rcc.o ABSOLUTE
@@ -2019,156 +2024,156 @@ Memory Map of the image
     Base Addr    Size         Type   Attr      Idx    E Section Name        Object
 
     0x08000000   0x00000188   Data   RO         2376    RESET               startup_stm32f407xx.o
-    0x08000188   0x00000008   Code   RO         3648  * !!!main             c_w.l(__main.o)
-    0x08000190   0x00000034   Code   RO         3809    !!!scatter          c_w.l(__scatter.o)
-    0x080001c4   0x0000001a   Code   RO         3811    !!handler_copy      c_w.l(__scatter_copy.o)
+    0x08000188   0x00000008   Code   RO         3666  * !!!main             c_w.l(__main.o)
+    0x08000190   0x00000034   Code   RO         3827    !!!scatter          c_w.l(__scatter.o)
+    0x080001c4   0x0000001a   Code   RO         3829    !!handler_copy      c_w.l(__scatter_copy.o)
     0x080001de   0x00000002   PAD
-    0x080001e0   0x0000001c   Code   RO         3813    !!handler_zi        c_w.l(__scatter_zi.o)
-    0x080001fc   0x00000002   Code   RO         3695    .ARM.Collect$$libinit$$00000000  c_w.l(libinit.o)
-    0x080001fe   0x00000004   Code   RO         3706    .ARM.Collect$$libinit$$00000001  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3709    .ARM.Collect$$libinit$$00000004  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3712    .ARM.Collect$$libinit$$0000000A  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3714    .ARM.Collect$$libinit$$0000000C  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3716    .ARM.Collect$$libinit$$0000000E  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3719    .ARM.Collect$$libinit$$00000011  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3721    .ARM.Collect$$libinit$$00000013  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3723    .ARM.Collect$$libinit$$00000015  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3725    .ARM.Collect$$libinit$$00000017  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3727    .ARM.Collect$$libinit$$00000019  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3729    .ARM.Collect$$libinit$$0000001B  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3731    .ARM.Collect$$libinit$$0000001D  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3733    .ARM.Collect$$libinit$$0000001F  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3735    .ARM.Collect$$libinit$$00000021  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3737    .ARM.Collect$$libinit$$00000023  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3739    .ARM.Collect$$libinit$$00000025  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3743    .ARM.Collect$$libinit$$0000002C  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3745    .ARM.Collect$$libinit$$0000002E  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3747    .ARM.Collect$$libinit$$00000030  c_w.l(libinit2.o)
-    0x08000202   0x00000000   Code   RO         3749    .ARM.Collect$$libinit$$00000032  c_w.l(libinit2.o)
-    0x08000202   0x00000002   Code   RO         3750    .ARM.Collect$$libinit$$00000033  c_w.l(libinit2.o)
-    0x08000204   0x00000002   Code   RO         3696    .ARM.Collect$$libshutdown$$00000000  c_w.l(libshutdown.o)
-    0x08000206   0x00000000   Code   RO         3752    .ARM.Collect$$libshutdown$$00000002  c_w.l(libshutdown2.o)
-    0x08000206   0x00000000   Code   RO         3754    .ARM.Collect$$libshutdown$$00000004  c_w.l(libshutdown2.o)
-    0x08000206   0x00000000   Code   RO         3757    .ARM.Collect$$libshutdown$$00000007  c_w.l(libshutdown2.o)
-    0x08000206   0x00000000   Code   RO         3760    .ARM.Collect$$libshutdown$$0000000A  c_w.l(libshutdown2.o)
-    0x08000206   0x00000000   Code   RO         3762    .ARM.Collect$$libshutdown$$0000000C  c_w.l(libshutdown2.o)
-    0x08000206   0x00000000   Code   RO         3765    .ARM.Collect$$libshutdown$$0000000F  c_w.l(libshutdown2.o)
-    0x08000206   0x00000002   Code   RO         3766    .ARM.Collect$$libshutdown$$00000010  c_w.l(libshutdown2.o)
-    0x08000208   0x00000000   Code   RO         3650    .ARM.Collect$$rtentry$$00000000  c_w.l(__rtentry.o)
-    0x08000208   0x00000000   Code   RO         3658    .ARM.Collect$$rtentry$$00000002  c_w.l(__rtentry2.o)
-    0x08000208   0x00000006   Code   RO         3670    .ARM.Collect$$rtentry$$00000004  c_w.l(__rtentry4.o)
-    0x0800020e   0x00000000   Code   RO         3660    .ARM.Collect$$rtentry$$00000009  c_w.l(__rtentry2.o)
-    0x0800020e   0x00000004   Code   RO         3661    .ARM.Collect$$rtentry$$0000000A  c_w.l(__rtentry2.o)
-    0x08000212   0x00000008   Code   RO         3662    .ARM.Collect$$rtentry$$0000000B  c_w.l(__rtentry2.o)
-    0x0800021a   0x00000008   Code   RO         3664    .ARM.Collect$$rtentry$$0000000D  c_w.l(__rtentry2.o)
-    0x08000222   0x00000002   Code   RO         3651    .ARM.Collect$$rtexit$$00000000  c_w.l(rtexit.o)
-    0x08000224   0x00000000   Code   RO         3673    .ARM.Collect$$rtexit$$00000002  c_w.l(rtexit2.o)
-    0x08000224   0x00000004   Code   RO         3674    .ARM.Collect$$rtexit$$00000003  c_w.l(rtexit2.o)
-    0x08000228   0x00000006   Code   RO         3675    .ARM.Collect$$rtexit$$00000004  c_w.l(rtexit2.o)
+    0x080001e0   0x0000001c   Code   RO         3831    !!handler_zi        c_w.l(__scatter_zi.o)
+    0x080001fc   0x00000002   Code   RO         3713    .ARM.Collect$$libinit$$00000000  c_w.l(libinit.o)
+    0x080001fe   0x00000004   Code   RO         3724    .ARM.Collect$$libinit$$00000001  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3727    .ARM.Collect$$libinit$$00000004  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3730    .ARM.Collect$$libinit$$0000000A  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3732    .ARM.Collect$$libinit$$0000000C  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3734    .ARM.Collect$$libinit$$0000000E  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3737    .ARM.Collect$$libinit$$00000011  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3739    .ARM.Collect$$libinit$$00000013  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3741    .ARM.Collect$$libinit$$00000015  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3743    .ARM.Collect$$libinit$$00000017  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3745    .ARM.Collect$$libinit$$00000019  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3747    .ARM.Collect$$libinit$$0000001B  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3749    .ARM.Collect$$libinit$$0000001D  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3751    .ARM.Collect$$libinit$$0000001F  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3753    .ARM.Collect$$libinit$$00000021  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3755    .ARM.Collect$$libinit$$00000023  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3757    .ARM.Collect$$libinit$$00000025  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3761    .ARM.Collect$$libinit$$0000002C  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3763    .ARM.Collect$$libinit$$0000002E  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3765    .ARM.Collect$$libinit$$00000030  c_w.l(libinit2.o)
+    0x08000202   0x00000000   Code   RO         3767    .ARM.Collect$$libinit$$00000032  c_w.l(libinit2.o)
+    0x08000202   0x00000002   Code   RO         3768    .ARM.Collect$$libinit$$00000033  c_w.l(libinit2.o)
+    0x08000204   0x00000002   Code   RO         3714    .ARM.Collect$$libshutdown$$00000000  c_w.l(libshutdown.o)
+    0x08000206   0x00000000   Code   RO         3770    .ARM.Collect$$libshutdown$$00000002  c_w.l(libshutdown2.o)
+    0x08000206   0x00000000   Code   RO         3772    .ARM.Collect$$libshutdown$$00000004  c_w.l(libshutdown2.o)
+    0x08000206   0x00000000   Code   RO         3775    .ARM.Collect$$libshutdown$$00000007  c_w.l(libshutdown2.o)
+    0x08000206   0x00000000   Code   RO         3778    .ARM.Collect$$libshutdown$$0000000A  c_w.l(libshutdown2.o)
+    0x08000206   0x00000000   Code   RO         3780    .ARM.Collect$$libshutdown$$0000000C  c_w.l(libshutdown2.o)
+    0x08000206   0x00000000   Code   RO         3783    .ARM.Collect$$libshutdown$$0000000F  c_w.l(libshutdown2.o)
+    0x08000206   0x00000002   Code   RO         3784    .ARM.Collect$$libshutdown$$00000010  c_w.l(libshutdown2.o)
+    0x08000208   0x00000000   Code   RO         3668    .ARM.Collect$$rtentry$$00000000  c_w.l(__rtentry.o)
+    0x08000208   0x00000000   Code   RO         3676    .ARM.Collect$$rtentry$$00000002  c_w.l(__rtentry2.o)
+    0x08000208   0x00000006   Code   RO         3688    .ARM.Collect$$rtentry$$00000004  c_w.l(__rtentry4.o)
+    0x0800020e   0x00000000   Code   RO         3678    .ARM.Collect$$rtentry$$00000009  c_w.l(__rtentry2.o)
+    0x0800020e   0x00000004   Code   RO         3679    .ARM.Collect$$rtentry$$0000000A  c_w.l(__rtentry2.o)
+    0x08000212   0x00000008   Code   RO         3680    .ARM.Collect$$rtentry$$0000000B  c_w.l(__rtentry2.o)
+    0x0800021a   0x00000008   Code   RO         3682    .ARM.Collect$$rtentry$$0000000D  c_w.l(__rtentry2.o)
+    0x08000222   0x00000002   Code   RO         3669    .ARM.Collect$$rtexit$$00000000  c_w.l(rtexit.o)
+    0x08000224   0x00000000   Code   RO         3691    .ARM.Collect$$rtexit$$00000002  c_w.l(rtexit2.o)
+    0x08000224   0x00000004   Code   RO         3692    .ARM.Collect$$rtexit$$00000003  c_w.l(rtexit2.o)
+    0x08000228   0x00000006   Code   RO         3693    .ARM.Collect$$rtexit$$00000004  c_w.l(rtexit2.o)
     0x0800022e   0x00000002   PAD
     0x08000230   0x0000001c   Code   RO          121    .emb_text           rtx_conf_cm.o
-    0x0800024c   0x00000198   Code   RO         3624    .emb_text           RTX_CM4.lib(hal_cm4.o)
+    0x0800024c   0x00000198   Code   RO         3642    .emb_text           RTX_CM4.lib(hal_cm4.o)
     0x080003e4   0x00000040   Code   RO         2377  * .text               startup_stm32f407xx.o
-    0x08000424   0x00000008   Code   RO         3639    .text               c_w.l(libspace.o)
-    0x0800042c   0x00000012   Code   RO         3644    .text               c_w.l(exit.o)
-    0x0800043e   0x00000006   Code   RO         3646    .text               c_w.l(heapauxi.o)
-    0x08000444   0x0000000c   Code   RO         3681    .text               c_w.l(sys_exit.o)
-    0x08000450   0x0000004a   Code   RO         3683    .text               c_w.l(sys_stackheap_outer.o)
-    0x0800049a   0x00000002   Code   RO         3697    .text               c_w.l(use_no_semi.o)
-    0x0800049c   0x00000000   Code   RO         3699    .text               c_w.l(indicate_semi.o)
-    0x0800049c   0x00000004   Code   RO         3634    SVC_TABLE           RTX_CM4.lib(svc_table.o)
+    0x08000424   0x00000008   Code   RO         3657    .text               c_w.l(libspace.o)
+    0x0800042c   0x00000012   Code   RO         3662    .text               c_w.l(exit.o)
+    0x0800043e   0x00000006   Code   RO         3664    .text               c_w.l(heapauxi.o)
+    0x08000444   0x0000000c   Code   RO         3699    .text               c_w.l(sys_exit.o)
+    0x08000450   0x0000004a   Code   RO         3701    .text               c_w.l(sys_stackheap_outer.o)
+    0x0800049a   0x00000002   Code   RO         3715    .text               c_w.l(use_no_semi.o)
+    0x0800049c   0x00000000   Code   RO         3717    .text               c_w.l(indicate_semi.o)
+    0x0800049c   0x00000004   Code   RO         3652    SVC_TABLE           RTX_CM4.lib(svc_table.o)
     0x080004a0   0x00000014   Code   RO         2385    i.SystemInit        system_stm32f4xx.o
-    0x080004b4   0x00000046   Code   RO         3518    i._init_box         RTX_CM4.lib(rt_membox.o)
+    0x080004b4   0x00000046   Code   RO         3536    i._init_box         RTX_CM4.lib(rt_membox.o)
     0x080004fa   0x00000002   PAD
     0x080004fc   0x00000020   Code   RO          123    i._mutex_acquire    rtx_conf_cm.o
     0x0800051c   0x0000001c   Code   RO          125    i._mutex_release    rtx_conf_cm.o
-    0x08000538   0x00000030   Code   RO         3571    i.dbg_init          RTX_CM4.lib(hal_cm.o)
-    0x08000568   0x00000020   Code   RO         3572    i.dbg_task_notify   RTX_CM4.lib(hal_cm.o)
-    0x08000588   0x00000010   Code   RO         3573    i.dbg_task_switch   RTX_CM4.lib(hal_cm.o)
-    0x08000598   0x0000002a   Code   RO         2421    i.isrMessageGet     RTX_CM4.lib(rt_cmsis.o)
-    0x080005c2   0x0000002c   Code   RO         2422    i.isrMessagePut     RTX_CM4.lib(rt_cmsis.o)
+    0x08000538   0x00000030   Code   RO         3589    i.dbg_init          RTX_CM4.lib(hal_cm.o)
+    0x08000568   0x00000020   Code   RO         3590    i.dbg_task_notify   RTX_CM4.lib(hal_cm.o)
+    0x08000588   0x00000010   Code   RO         3591    i.dbg_task_switch   RTX_CM4.lib(hal_cm.o)
+    0x08000598   0x0000002a   Code   RO         2439    i.isrMessageGet     RTX_CM4.lib(rt_cmsis.o)
+    0x080005c2   0x0000002c   Code   RO         2440    i.isrMessagePut     RTX_CM4.lib(rt_cmsis.o)
     0x080005ee   0x00000002   PAD
-    0x080005f0   0x00000052   Code   RO         3373    i.isr_mbx_receive   RTX_CM4.lib(rt_mailbox.o)
-    0x08000642   0x0000000e   Code   RO         3374    i.isr_mbx_send      RTX_CM4.lib(rt_mailbox.o)
+    0x080005f0   0x00000052   Code   RO         3391    i.isr_mbx_receive   RTX_CM4.lib(rt_mailbox.o)
+    0x08000642   0x0000000e   Code   RO         3392    i.isr_mbx_send      RTX_CM4.lib(rt_mailbox.o)
     0x08000650   0x00000004   Code   RO            4    i.main              main.o
-    0x08000654   0x00000024   Code   RO         2426    i.osKernelInitialize  RTX_CM4.lib(rt_cmsis.o)
-    0x08000678   0x0000006c   Code   RO         2428    i.osKernelStart     RTX_CM4.lib(rt_cmsis.o)
-    0x080006e4   0x00000018   Code   RO         2437    i.osMessageGet      RTX_CM4.lib(rt_cmsis.o)
-    0x080006fc   0x00000030   Code   RO         2454    i.osThreadCreate    RTX_CM4.lib(rt_cmsis.o)
-    0x0800072c   0x00000018   Code   RO         2455    i.osThreadExit      RTX_CM4.lib(rt_cmsis.o)
-    0x08000744   0x0000000c   Code   RO         2461    i.osTimerCall       RTX_CM4.lib(rt_cmsis.o)
-    0x08000750   0x0000002c   Code   RO         2466    i.osTimerThread     RTX_CM4.lib(rt_cmsis.o)
+    0x08000654   0x00000024   Code   RO         2444    i.osKernelInitialize  RTX_CM4.lib(rt_cmsis.o)
+    0x08000678   0x0000006c   Code   RO         2446    i.osKernelStart     RTX_CM4.lib(rt_cmsis.o)
+    0x080006e4   0x00000018   Code   RO         2455    i.osMessageGet      RTX_CM4.lib(rt_cmsis.o)
+    0x080006fc   0x00000030   Code   RO         2472    i.osThreadCreate    RTX_CM4.lib(rt_cmsis.o)
+    0x0800072c   0x00000018   Code   RO         2473    i.osThreadExit      RTX_CM4.lib(rt_cmsis.o)
+    0x08000744   0x0000000c   Code   RO         2479    i.osTimerCall       RTX_CM4.lib(rt_cmsis.o)
+    0x08000750   0x0000002c   Code   RO         2484    i.osTimerThread     RTX_CM4.lib(rt_cmsis.o)
     0x0800077c   0x00000022   Code   RO          126    i.os_error          rtx_conf_cm.o
     0x0800079e   0x00000004   Code   RO          127    i.os_idle_demon     rtx_conf_cm.o
     0x080007a2   0x00000002   PAD
-    0x080007a4   0x00000028   Code   RO         3165    i.os_tick_init      RTX_CM4.lib(rt_system.o)
-    0x080007cc   0x00000002   Code   RO         3166    i.os_tick_irqack    RTX_CM4.lib(rt_system.o)
-    0x080007ce   0x0000001a   Code   RO         3519    i.rt_alloc_box      RTX_CM4.lib(rt_membox.o)
-    0x080007e8   0x0000003e   Code   RO         3547    i.rt_alloc_mem      RTX_CM4.lib(rt_memory.o)
+    0x080007a4   0x00000028   Code   RO         3183    i.os_tick_init      RTX_CM4.lib(rt_system.o)
+    0x080007cc   0x00000002   Code   RO         3184    i.os_tick_irqack    RTX_CM4.lib(rt_system.o)
+    0x080007ce   0x0000001a   Code   RO         3537    i.rt_alloc_box      RTX_CM4.lib(rt_membox.o)
+    0x080007e8   0x0000003e   Code   RO         3565    i.rt_alloc_mem      RTX_CM4.lib(rt_memory.o)
     0x08000826   0x00000002   PAD
-    0x08000828   0x00000038   Code   RO         3046    i.rt_block          RTX_CM4.lib(rt_task.o)
-    0x08000860   0x00000048   Code   RO         3496    i.rt_chk_robin      RTX_CM4.lib(rt_robin.o)
-    0x080008a8   0x00000070   Code   RO         3297    i.rt_dec_dly        RTX_CM4.lib(rt_list.o)
-    0x08000918   0x00000044   Code   RO         3047    i.rt_dispatch       RTX_CM4.lib(rt_task.o)
-    0x0800095c   0x00000050   Code   RO         3258    i.rt_evt_psh        RTX_CM4.lib(rt_event.o)
-    0x080009ac   0x0000002c   Code   RO         3520    i.rt_free_box       RTX_CM4.lib(rt_membox.o)
-    0x080009d8   0x00000028   Code   RO         3548    i.rt_free_mem       RTX_CM4.lib(rt_memory.o)
-    0x08000a00   0x00000028   Code   RO         3298    i.rt_get_first      RTX_CM4.lib(rt_list.o)
-    0x08000a28   0x00000008   Code   RO         2471    i.rt_id2obj         RTX_CM4.lib(rt_cmsis.o)
-    0x08000a30   0x00000048   Code   RO         3048    i.rt_init_context   RTX_CM4.lib(rt_task.o)
-    0x08000a78   0x0000001a   Code   RO         3549    i.rt_init_mem       RTX_CM4.lib(rt_memory.o)
+    0x08000828   0x00000038   Code   RO         3064    i.rt_block          RTX_CM4.lib(rt_task.o)
+    0x08000860   0x00000048   Code   RO         3514    i.rt_chk_robin      RTX_CM4.lib(rt_robin.o)
+    0x080008a8   0x00000070   Code   RO         3315    i.rt_dec_dly        RTX_CM4.lib(rt_list.o)
+    0x08000918   0x00000044   Code   RO         3065    i.rt_dispatch       RTX_CM4.lib(rt_task.o)
+    0x0800095c   0x00000050   Code   RO         3276    i.rt_evt_psh        RTX_CM4.lib(rt_event.o)
+    0x080009ac   0x0000002c   Code   RO         3538    i.rt_free_box       RTX_CM4.lib(rt_membox.o)
+    0x080009d8   0x00000028   Code   RO         3566    i.rt_free_mem       RTX_CM4.lib(rt_memory.o)
+    0x08000a00   0x00000028   Code   RO         3316    i.rt_get_first      RTX_CM4.lib(rt_list.o)
+    0x08000a28   0x00000008   Code   RO         2489    i.rt_id2obj         RTX_CM4.lib(rt_cmsis.o)
+    0x08000a30   0x00000048   Code   RO         3066    i.rt_init_context   RTX_CM4.lib(rt_task.o)
+    0x08000a78   0x0000001a   Code   RO         3567    i.rt_init_mem       RTX_CM4.lib(rt_memory.o)
     0x08000a92   0x00000002   PAD
-    0x08000a94   0x00000018   Code   RO         3497    i.rt_init_robin     RTX_CM4.lib(rt_robin.o)
-    0x08000aac   0x00000080   Code   RO         3574    i.rt_init_stack     RTX_CM4.lib(hal_cm.o)
-    0x08000b2c   0x00000008   Code   RO         3375    i.rt_mbx_check      RTX_CM4.lib(rt_mailbox.o)
-    0x08000b34   0x0000001a   Code   RO         3376    i.rt_mbx_init       RTX_CM4.lib(rt_mailbox.o)
+    0x08000a94   0x00000018   Code   RO         3515    i.rt_init_robin     RTX_CM4.lib(rt_robin.o)
+    0x08000aac   0x00000080   Code   RO         3592    i.rt_init_stack     RTX_CM4.lib(hal_cm.o)
+    0x08000b2c   0x00000008   Code   RO         3393    i.rt_mbx_check      RTX_CM4.lib(rt_mailbox.o)
+    0x08000b34   0x0000001a   Code   RO         3394    i.rt_mbx_init       RTX_CM4.lib(rt_mailbox.o)
     0x08000b4e   0x00000002   PAD
-    0x08000b50   0x000000f0   Code   RO         3377    i.rt_mbx_psh        RTX_CM4.lib(rt_mailbox.o)
-    0x08000c40   0x000000b4   Code   RO         3379    i.rt_mbx_wait       RTX_CM4.lib(rt_mailbox.o)
-    0x08000cf4   0x00000044   Code   RO         2472    i.rt_ms2tick        RTX_CM4.lib(rt_cmsis.o)
-    0x08000d38   0x000000d8   Code   RO         3132    i.rt_mut_release    RTX_CM4.lib(rt_mutex.o)
-    0x08000e10   0x00000068   Code   RO         3133    i.rt_mut_wait       RTX_CM4.lib(rt_mutex.o)
-    0x08000e78   0x0000007c   Code   RO         3169    i.rt_pop_req        RTX_CM4.lib(rt_system.o)
-    0x08000ef4   0x00000020   Code   RO         3170    i.rt_psh_req        RTX_CM4.lib(rt_system.o)
-    0x08000f14   0x0000005c   Code   RO         3300    i.rt_psq_enq        RTX_CM4.lib(rt_list.o)
-    0x08000f70   0x00000048   Code   RO         3301    i.rt_put_dly        RTX_CM4.lib(rt_list.o)
-    0x08000fb8   0x00000036   Code   RO         3302    i.rt_put_prio       RTX_CM4.lib(rt_list.o)
+    0x08000b50   0x000000f0   Code   RO         3395    i.rt_mbx_psh        RTX_CM4.lib(rt_mailbox.o)
+    0x08000c40   0x000000b4   Code   RO         3397    i.rt_mbx_wait       RTX_CM4.lib(rt_mailbox.o)
+    0x08000cf4   0x00000044   Code   RO         2490    i.rt_ms2tick        RTX_CM4.lib(rt_cmsis.o)
+    0x08000d38   0x000000d8   Code   RO         3150    i.rt_mut_release    RTX_CM4.lib(rt_mutex.o)
+    0x08000e10   0x00000068   Code   RO         3151    i.rt_mut_wait       RTX_CM4.lib(rt_mutex.o)
+    0x08000e78   0x0000007c   Code   RO         3187    i.rt_pop_req        RTX_CM4.lib(rt_system.o)
+    0x08000ef4   0x00000020   Code   RO         3188    i.rt_psh_req        RTX_CM4.lib(rt_system.o)
+    0x08000f14   0x0000005c   Code   RO         3318    i.rt_psq_enq        RTX_CM4.lib(rt_list.o)
+    0x08000f70   0x00000048   Code   RO         3319    i.rt_put_dly        RTX_CM4.lib(rt_list.o)
+    0x08000fb8   0x00000036   Code   RO         3320    i.rt_put_prio       RTX_CM4.lib(rt_list.o)
     0x08000fee   0x00000002   PAD
-    0x08000ff0   0x00000014   Code   RO         3303    i.rt_put_rdy_first  RTX_CM4.lib(rt_list.o)
-    0x08001004   0x00000034   Code   RO         3304    i.rt_resort_prio    RTX_CM4.lib(rt_list.o)
-    0x08001038   0x00000010   Code   RO         3575    i.rt_ret_regs       RTX_CM4.lib(hal_cm.o)
-    0x08001048   0x0000000c   Code   RO         3576    i.rt_ret_val        RTX_CM4.lib(hal_cm.o)
-    0x08001054   0x00000010   Code   RO         3577    i.rt_ret_val2       RTX_CM4.lib(hal_cm.o)
-    0x08001064   0x00000028   Code   RO         3305    i.rt_rmv_dly        RTX_CM4.lib(rt_list.o)
-    0x0800108c   0x00000030   Code   RO         3306    i.rt_rmv_list       RTX_CM4.lib(rt_list.o)
-    0x080010bc   0x00000034   Code   RO         3424    i.rt_sem_psh        RTX_CM4.lib(rt_semaphore.o)
-    0x080010f0   0x00000024   Code   RO         3172    i.rt_stk_check      RTX_CM4.lib(rt_system.o)
-    0x08001114   0x00000028   Code   RO         3049    i.rt_switch_req     RTX_CM4.lib(rt_task.o)
-    0x0800113c   0x000000cc   Code   RO         3050    i.rt_sys_init       RTX_CM4.lib(rt_task.o)
-    0x08001208   0x00000078   Code   RO         3051    i.rt_sys_start      RTX_CM4.lib(rt_task.o)
-    0x08001280   0x00000040   Code   RO         3174    i.rt_systick        RTX_CM4.lib(rt_system.o)
-    0x080012c0   0x00000012   Code   RO         2473    i.rt_tid2ptcb       RTX_CM4.lib(rt_cmsis.o)
+    0x08000ff0   0x00000014   Code   RO         3321    i.rt_put_rdy_first  RTX_CM4.lib(rt_list.o)
+    0x08001004   0x00000034   Code   RO         3322    i.rt_resort_prio    RTX_CM4.lib(rt_list.o)
+    0x08001038   0x00000010   Code   RO         3593    i.rt_ret_regs       RTX_CM4.lib(hal_cm.o)
+    0x08001048   0x0000000c   Code   RO         3594    i.rt_ret_val        RTX_CM4.lib(hal_cm.o)
+    0x08001054   0x00000010   Code   RO         3595    i.rt_ret_val2       RTX_CM4.lib(hal_cm.o)
+    0x08001064   0x00000028   Code   RO         3323    i.rt_rmv_dly        RTX_CM4.lib(rt_list.o)
+    0x0800108c   0x00000030   Code   RO         3324    i.rt_rmv_list       RTX_CM4.lib(rt_list.o)
+    0x080010bc   0x00000034   Code   RO         3442    i.rt_sem_psh        RTX_CM4.lib(rt_semaphore.o)
+    0x080010f0   0x00000024   Code   RO         3190    i.rt_stk_check      RTX_CM4.lib(rt_system.o)
+    0x08001114   0x00000028   Code   RO         3067    i.rt_switch_req     RTX_CM4.lib(rt_task.o)
+    0x0800113c   0x000000cc   Code   RO         3068    i.rt_sys_init       RTX_CM4.lib(rt_task.o)
+    0x08001208   0x00000078   Code   RO         3069    i.rt_sys_start      RTX_CM4.lib(rt_task.o)
+    0x08001280   0x00000040   Code   RO         3192    i.rt_systick        RTX_CM4.lib(rt_system.o)
+    0x080012c0   0x00000012   Code   RO         2491    i.rt_tid2ptcb       RTX_CM4.lib(rt_cmsis.o)
     0x080012d2   0x00000002   PAD
-    0x080012d4   0x00000034   Code   RO         2474    i.rt_timer_insert   RTX_CM4.lib(rt_cmsis.o)
-    0x08001308   0x00000088   Code   RO         3052    i.rt_tsk_create     RTX_CM4.lib(rt_task.o)
-    0x08001390   0x0000017c   Code   RO         3053    i.rt_tsk_delete     RTX_CM4.lib(rt_task.o)
-    0x0800150c   0x0000007c   Code   RO         3055    i.rt_tsk_prio       RTX_CM4.lib(rt_task.o)
-    0x08001588   0x00000010   Code   RO         3056    i.rt_tsk_self       RTX_CM4.lib(rt_task.o)
-    0x08001598   0x00000070   Code   RO         2477    i.svcKernelInitialize  RTX_CM4.lib(rt_cmsis.o)
-    0x08001608   0x00000048   Code   RO         2479    i.svcKernelStart    RTX_CM4.lib(rt_cmsis.o)
-    0x08001650   0x00000024   Code   RO         2482    i.svcMessageCreate  RTX_CM4.lib(rt_cmsis.o)
-    0x08001674   0x0000003a   Code   RO         2483    i.svcMessageGet     RTX_CM4.lib(rt_cmsis.o)
+    0x080012d4   0x00000034   Code   RO         2492    i.rt_timer_insert   RTX_CM4.lib(rt_cmsis.o)
+    0x08001308   0x00000088   Code   RO         3070    i.rt_tsk_create     RTX_CM4.lib(rt_task.o)
+    0x08001390   0x0000017c   Code   RO         3071    i.rt_tsk_delete     RTX_CM4.lib(rt_task.o)
+    0x0800150c   0x0000007c   Code   RO         3073    i.rt_tsk_prio       RTX_CM4.lib(rt_task.o)
+    0x08001588   0x00000010   Code   RO         3074    i.rt_tsk_self       RTX_CM4.lib(rt_task.o)
+    0x08001598   0x00000070   Code   RO         2495    i.svcKernelInitialize  RTX_CM4.lib(rt_cmsis.o)
+    0x08001608   0x00000048   Code   RO         2497    i.svcKernelStart    RTX_CM4.lib(rt_cmsis.o)
+    0x08001650   0x00000024   Code   RO         2500    i.svcMessageCreate  RTX_CM4.lib(rt_cmsis.o)
+    0x08001674   0x0000003a   Code   RO         2501    i.svcMessageGet     RTX_CM4.lib(rt_cmsis.o)
     0x080016ae   0x00000002   PAD
-    0x080016b0   0x00000070   Code   RO         2497    i.svcThreadCreate   RTX_CM4.lib(rt_cmsis.o)
-    0x08001720   0x0000001c   Code   RO         2498    i.svcThreadGetId    RTX_CM4.lib(rt_cmsis.o)
-    0x0800173c   0x00000038   Code   RO         2501    i.svcThreadTerminate  RTX_CM4.lib(rt_cmsis.o)
-    0x08001774   0x00000018   Code   RO         2503    i.svcTimerCall      RTX_CM4.lib(rt_cmsis.o)
-    0x0800178c   0x0000005c   Code   RO         2512    i.sysTimerTick      RTX_CM4.lib(rt_cmsis.o)
-    0x080017e8   0x0000000a   Code   RO         3773    x$fpl$fpinit        fz_wm.l(fpinit.o)
+    0x080016b0   0x00000070   Code   RO         2515    i.svcThreadCreate   RTX_CM4.lib(rt_cmsis.o)
+    0x08001720   0x0000001c   Code   RO         2516    i.svcThreadGetId    RTX_CM4.lib(rt_cmsis.o)
+    0x0800173c   0x00000038   Code   RO         2519    i.svcThreadTerminate  RTX_CM4.lib(rt_cmsis.o)
+    0x08001774   0x00000018   Code   RO         2521    i.svcTimerCall      RTX_CM4.lib(rt_cmsis.o)
+    0x0800178c   0x0000005c   Code   RO         2530    i.sysTimerTick      RTX_CM4.lib(rt_cmsis.o)
+    0x080017e8   0x0000000a   Code   RO         3791    x$fpl$fpinit        fz_wm.l(fpinit.o)
     0x080017f2   0x00000002   PAD
     0x080017f4   0x00000056   Data   RO          129    .constdata          rtx_conf_cm.o
     0x0800184a   0x00000002   PAD
-    0x0800184c   0x00000020   Data   RO         3807    Region$$Table       anon$$obj.o
+    0x0800184c   0x00000020   Data   RO         3825    Region$$Table       anon$$obj.o
 
 
     Execution Region ER_RW (Base: 0x20000000, Size: 0x0000004c, Max: 0xffffffff, ABSOLUTE)
@@ -2176,12 +2181,12 @@ Memory Map of the image
     Base Addr    Size         Type   Attr      Idx    E Section Name        Object
 
     0x20000000   0x00000024   Data   RW          130    .data               rtx_conf_cm.o
-    0x20000024   0x00000008   Data   RW         2515    .data               RTX_CM4.lib(rt_cmsis.o)
-    0x2000002c   0x00000008   Data   RW         3058    .data               RTX_CM4.lib(rt_task.o)
-    0x20000034   0x00000008   Data   RW         3177    .data               RTX_CM4.lib(rt_system.o)
-    0x2000003c   0x00000004   Data   RW         3467    .data               RTX_CM4.lib(rt_time.o)
-    0x20000040   0x00000008   Data   RW         3498    .data               RTX_CM4.lib(rt_robin.o)
-    0x20000048   0x00000001   Data   RW         3578    .data               RTX_CM4.lib(hal_cm.o)
+    0x20000024   0x00000008   Data   RW         2533    .data               RTX_CM4.lib(rt_cmsis.o)
+    0x2000002c   0x00000008   Data   RW         3076    .data               RTX_CM4.lib(rt_task.o)
+    0x20000034   0x00000008   Data   RW         3195    .data               RTX_CM4.lib(rt_system.o)
+    0x2000003c   0x00000004   Data   RW         3485    .data               RTX_CM4.lib(rt_time.o)
+    0x20000040   0x00000008   Data   RW         3516    .data               RTX_CM4.lib(rt_robin.o)
+    0x20000048   0x00000001   Data   RW         3596    .data               RTX_CM4.lib(hal_cm.o)
 
 
     Execution Region ER_ZI (Base: 0x2000004c, Size: 0x00001294, Max: 0xffffffff, ABSOLUTE)
@@ -2190,9 +2195,9 @@ Memory Map of the image
 
     0x2000004c   0x00000004   PAD
     0x20000050   0x00000bc8   Zero   RW          128    .bss                rtx_conf_cm.o
-    0x20000c18   0x00000034   Zero   RW         3057    .bss                RTX_CM4.lib(rt_task.o)
-    0x20000c4c   0x00000030   Zero   RW         3307    .bss                RTX_CM4.lib(rt_list.o)
-    0x20000c7c   0x00000060   Zero   RW         3640    .bss                c_w.l(libspace.o)
+    0x20000c18   0x00000034   Zero   RW         3075    .bss                RTX_CM4.lib(rt_task.o)
+    0x20000c4c   0x00000030   Zero   RW         3325    .bss                RTX_CM4.lib(rt_list.o)
+    0x20000c7c   0x00000060   Zero   RW         3658    .bss                c_w.l(libspace.o)
     0x20000cdc   0x00000004   PAD
     0x20000ce0   0x00000200   Zero   RW         2375    HEAP                startup_stm32f407xx.o
     0x20000ee0   0x00000400   Zero   RW         2374    STACK               startup_stm32f407xx.o
