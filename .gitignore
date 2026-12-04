@@ -6,3 +6,6 @@ Thumbs.db
 __pycache__/
 *.pyc
 .ini
+
+# Build folder
+Objects/
